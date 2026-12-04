@@ -1,0 +1,15 @@
+{
+  "name": "lab-help-queue",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node start.js",
+    "start:tickets": "node services/tickets.js",
+    "start:workflow": "node services/workflow.js",
+    "start:audit": "node services/audit.js",
+    "start:realtime": "node services/realtime.js",
+    "test": "node --test"
+  }
+}
